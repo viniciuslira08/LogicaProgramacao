@@ -1,0 +1,7 @@
+print("HELLO WORLD")
+print("HELLO AGAIN")
+print("I LIKE TYPING THIS.")
+print("THIS IS FUN.")
+print("YAY! PRINTING.")
+print("I'd much rather you 'not'.")
+print('I "said" do not touch this.')
